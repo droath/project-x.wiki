@@ -2,7 +2,7 @@ Are you encountering odd behavior? Here are some Docker specific commands to hel
 
 * List all running containers: `docker-ps`
    * If you see something you don't expect you can remove it with `docker rm name-of-container -f`
-* List all containers (both running and halted): `docker ps -a`: 
+* List all containers (both running and halted): `docker ps -a`
    * If you see something you don't expect you can remove it with `docker rm name-of-container`
 * List all volumes on your localhost (where mysql data is stored): `docker volume ls`
    * If you see something you don't expect you can remove it with `docker volume rm name-of-container`
