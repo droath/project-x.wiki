@@ -1,8 +1,8 @@
 Are you encountering odd behavior? Here are some Docker specific commands to help diagnose the problem.
 
-* `docker-ps` : list all running containers.
+* List all running containers: `docker-ps`
    * If you see something you don't expect you can remove it with `docker rm name-of-container -f`
-* `docker ps -a`: list all containers (both running and halted)
+* List all containers (both running and halted): `docker ps -a`: 
    * If you see something you don't expect you can remove it with `docker rm name-of-container`
-* `docker volume ls`: list all volumes on your localhost (where mysql data is stored)
+* List all volumes on your localhost (where mysql data is stored): `docker volume ls`
    * If you see something you don't expect you can remove it with `docker volume rm name-of-container`
