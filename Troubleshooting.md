@@ -1,6 +1,6 @@
 Are you encountering odd behavior? Here are some Docker specific commands to help diagnose the problem.
 
-* List all running containers: `docker-ps`
+* List all running containers: `docker ps`
    * If you see something you don't expect you can remove it with `docker rm name-of-container -f`
 * List all containers (both running and halted): `docker ps -a`
    * If you see something you don't expect you can remove it with `docker rm name-of-container`
